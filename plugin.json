@@ -1,0 +1,15 @@
+{
+    "id": "lucky-theme",
+    "name": "Lucky Theme",
+    "author": "Lucky",
+    "version": "1.0.0",
+    "description": "A lucky Theme lol",
+    "category": "theme",
+    "url": "https://github.com/Luckygermany/lucky_theme/main",
+    "update_url": null,
+    "namespace": "Luckygermany\\lucky_theme",
+    "class": "LuckyThemePlugin",
+    "panels": null,
+    "panel_version": null,
+    "composer_packages": null
+}
